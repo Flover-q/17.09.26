@@ -19,8 +19,7 @@
 
 ## Запуск
 
-Проект на GitHub: [Flover-q/17.09.26](https://github.com/Flover-q/17.09.26)
-
+Проект на GitHub: [Flover-q/17.09.26](https://flover-q.github.io/17.09.26/)
 Для локального запуска откройте файл `index.php` через встроенный сервер:
 ```bash
 C:\php\php.exe -S localhost:8000
